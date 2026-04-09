@@ -1,4 +1,4 @@
-#  TEKTAL – Documentation Wiki (Partie Admin)
+#  TEKTAL – Documentation (Partie Admin)
 
 ##  Présentation générale
 
