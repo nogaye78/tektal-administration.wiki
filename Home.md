@@ -140,7 +140,10 @@ Les hooks permettent de centraliser les appels de données.
 3. L’administrateur peut :
    - créer un chemin  
    - ajouter des vidéos  
-   - consulter les utilisateurs  
+   - consulter les utilisateurs 
+   - Changer le rôle ou le statut d’un utilisateur pour le passer en **Admin** ( accès complet à toutes les fonctionnalités de l’administration) ou en  **Établissement** (accès limité aux fonctionnalités spécifiques aux établissements)
+
+
 4. Les données sont synchronisées avec l’application mobile  
 
 ---
