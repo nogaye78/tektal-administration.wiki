@@ -133,7 +133,7 @@ Les hooks permettent de centraliser les appels de données.
 
 ---
 
-## 🧠 Logique globale de l’application
+##  Logique globale de l’application
 
 1. L’admin se connecte à l’application  
 2. Le dashboard affiche les données globales  
