@@ -1,7 +1,6 @@
 # TEKTAL
-## WIKI — Guide Administrateur
+## Guide Administrateur
 ### Panel de contrôle · Actions et procédures
-Version 1.0.0 · Avril 2026
 
 ---
 
